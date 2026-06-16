@@ -1,0 +1,198 @@
+{
+  "site_info": {
+    "name": "Desafio Seca Barriga 35 Dias",
+    "author": "Prof. Matheus Nelio",
+    "title": "Desafio Seca Barriga 35 Dias | Prof. Matheus Nelio",
+    "description": "Transforme seu corpo em 35 dias com o método do Prof. Matheus Nelio. Sem dieta radical, sem horas de academia. Vagas limitadas.",
+    "og_title": "Desafio Seca Barriga 35 Dias",
+    "og_description": "O programa que já transformou centenas de corpos, sem dieta radical e sem passar horas na academia.",
+    "url": "https://desafio-shape-boost.lovable.app",
+    "year": 2026
+  },
+  "assets": {
+    "hero_image": {
+      "filename": "hero-tablet.webp",
+      "content_type": "image/webp",
+      "size": 76260,
+      "asset_id": "49074339-78c9-4e1f-b780-d7b0d7fadd38",
+      "url": "https://desafio-shape-boost.lovable.app/__l5e/assets-v1/49074339-78c9-4e1f-b780-d7b0d7fadd38/hero-tablet.webp"
+    },
+    "professor_image": {
+      "filename": "professor.png",
+      "content_type": "image/png",
+      "size": 103711,
+      "asset_id": "beb66643-d81d-41d9-a957-4e47415aaa20",
+      "url": "https://desafio-shape-boost.lovable.app/__l5e/assets-v1/beb66643-d81d-41d9-a957-4e47415aaa20/professor.png"
+    }
+  },
+  "social_proof": {
+    "stats": [
+      { "value": "+500", "label": "alunos transformados" },
+      { "value": "35 dias", "label": "de resultado" },
+      { "value": "Metodologia", "label": "comprovada" },
+      { "value": "Suporte", "label": "diário" }
+    ]
+  },
+  "identification": {
+    "title": "Isso soa familiar para você?",
+    "pain_points": [
+      "Tenta fazer dieta mas não consegue manter",
+      "Faz exercício mas a barriga não some",
+      "Não tem tempo para academia todo dia",
+      "Já tentou de tudo e nada funcionou",
+      "Se sente sem energia e desmotivado(a)"
+    ],
+    "conclusion": "Se você marcou pelo menos um item acima, o Desafio Seca Barriga 35 Dias foi criado EXATAMENTE para você."
+  },
+  "professor": {
+    "name": "Prof. Matheus Nelio",
+    "title": "Conheça seu professor",
+    "badges": [
+      "Personal Trainer Certificado",
+      "Especialista em Emagrecimento",
+      "+10 Anos de Experiência"
+    ],
+    "description": "Há mais de uma década ajudando homens e mulheres a transformarem o corpo e a autoestima através de um método prático, sustentável e adaptado à rotina real. Minha missão é simples: te entregar resultado em 35 dias e te ensinar a manter pra sempre."
+  },
+  "features": {
+    "title": "35 dias para transformar seu corpo de vez",
+    "items": [
+      {
+        "icon": "🎯",
+        "title": "Treinos direcionados",
+        "description": "Exercícios focados no core e queima de gordura, com vídeos passo a passo."
+      },
+      {
+        "icon": "🥗",
+        "title": "Guia alimentar",
+        "description": "Sem passar fome, sem cortar tudo. Cardápios simples e saborosos."
+      },
+      {
+        "icon": "💬",
+        "title": "Suporte diário",
+        "description": "Grupo exclusivo com acompanhamento direto do professor e da equipe."
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "O que os alunos estão dizendo",
+    "subtitle": "Histórias reais de quem aplicou o método e transformou o corpo em poucas semanas.",
+    "items": [
+      {
+        "name": "Carla Mendes",
+        "role": "Aluna do Desafio",
+        "text": "O suporte do professor faz toda a diferença. Em poucas semanas a roupa começou a folgar e a autoestima voltou.",
+        "image_url": "https://files.catbox.moe/gs7s2k.webp",
+        "rating": 5
+      },
+      {
+        "name": "Joana Alves",
+        "role": "Aluna do Desafio",
+        "text": "Perdi 11cm de cintura. O grupo motiva todos os dias e o Matheus responde rápido sempre que preciso.",
+        "image_url": "https://files.catbox.moe/f7941u.webp",
+        "rating": 5
+      },
+      {
+        "name": "Bruna Castro",
+        "role": "Aluna do Desafio",
+        "text": "Finalmente um programa que entende quem tem pouco tempo. Treino curto, eficiente e o abdômen apareceu.",
+        "image_url": "https://files.catbox.moe/nq3e95.webp",
+        "rating": 5
+      },
+      {
+        "name": "Mariana Dias",
+        "role": "Aluna do Desafio",
+        "text": "Sem dieta maluca, sem passar fome. Em 35 dias o espelho mostrou a diferença que eu queria há anos.",
+        "image_url": "https://files.catbox.moe/bjetb2.webp",
+        "rating": 5
+      },
+      {
+        "name": "Fernanda Reis",
+        "role": "Aluna do Desafio",
+        "text": "Os vídeos passo a passo me deram segurança para treinar sozinha. Resultado visível já na 2ª semana.",
+        "image_url": "https://files.catbox.moe/b9317i.webp",
+        "rating": 5
+      },
+      {
+        "name": "Tatiane Borges",
+        "role": "Aluna do Desafio",
+        "text": "O melhor investimento que fiz em mim. Mudou meu corpo e minha cabeça. Recomendo de olhos fechados.",
+        "image_url": "https://files.catbox.moe/15zzr8.jpg",
+        "rating": 5
+      }
+    ]
+  },
+  "included": {
+    "title": "Tudo que está incluído no Desafio",
+    "items": [
+      "Plano de treino completo de 35 dias",
+      "Guia alimentar prático sem restrições absurdas",
+      "Vídeos demonstrativos de todos os exercícios",
+      "Grupo VIP com suporte diário",
+      "Bônus: protocolo de recuperação e mobilidade",
+      "Bônus: cardápios e receitas exclusivas",
+      "Acesso vitalício à área de membros"
+    ]
+  },
+  "offer": {
+    "badge": "Oferta de lançamento",
+    "title": "Comece hoje mesmo",
+    "subtitle": "Acesso imediato a tudo que você viu acima:",
+    "original_price": "De R$ 197,00",
+    "price_label": "Por apenas",
+    "price": "R$ 47,00",
+    "installments": "à vista ou em até 12x no cartão",
+    "cta_text": "QUERO GARANTIR MINHA VAGA AGORA »",
+    "security_badges": [
+      "🔒 Compra 100% Segura",
+      "✅ Garantia de 7 dias",
+      "⚡ Acesso imediato"
+    ]
+  },
+  "guarantee": {
+    "title": "Garantia Incondicional de 7 Dias",
+    "description": "Se em 7 dias você não estiver satisfeito(a) com o programa, devolvemos 100% do seu dinheiro. Sem perguntas, sem burocracia. O risco é todo nosso.",
+    "icon": "🛡️"
+  },
+  "faq": {
+    "title": "Perguntas Frequentes",
+    "items": [
+      {
+        "question": "Para quem é o desafio?",
+        "answer": "Para homens e mulheres que querem secar a barriga, perder gordura e ganhar disposição em apenas 35 dias, mesmo com pouco tempo e sem experiência em academia."
+      },
+      {
+        "question": "Preciso ter experiência com exercícios?",
+        "answer": "Não. Os treinos são progressivos, com vídeos demonstrativos e adaptações para iniciantes, intermediários e avançados."
+      },
+      {
+        "question": "Quanto tempo por dia preciso dedicar?",
+        "answer": "Entre 20 e 40 minutos por dia. O método foi desenhado para caber na rotina de quem tem pouco tempo."
+      },
+      {
+        "question": "Como recebo o material?",
+        "answer": "Logo após a compra você recebe o acesso por e-mail e WhatsApp, com login na área de membros e entrada no grupo de suporte."
+      },
+      {
+        "question": "O que acontece depois dos 35 dias?",
+        "answer": "Você mantém o acesso vitalício a todos os materiais e ainda recebe a continuidade do método para sustentar o resultado."
+      }
+    ]
+  },
+  "final_cta": {
+    "badge": "Últimas vagas",
+    "title": "Restam apenas 37 vagas com esse preço",
+    "description": "A próxima turma será aberta apenas no fim do mês e por um valor mais alto. Garanta a sua agora.",
+    "cta_text": "QUERO MINHA VAGA AGORA »"
+  },
+  "footer": {
+    "brand": "PROF. MATHEUS NELIO",
+    "tagline": "Desafio Seca Barriga 35 Dias",
+    "links": [
+      { "label": "Política de Privacidade", "url": "#" },
+      { "label": "Termos de Uso", "url": "#" }
+    ],
+    "copyright": "© 2026 Matheus Nelio. Todos os direitos reservados.",
+    "disclaimer": "Este produto não garante resultados, eles dependem do esforço de cada aluno."
+  }
+}
